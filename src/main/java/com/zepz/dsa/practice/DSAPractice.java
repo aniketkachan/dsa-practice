@@ -238,6 +238,22 @@ public class DSAPractice {
 
     }
 
+    /*
+        Given an integer array nums, find the contiguous subarray that has the largest sum and return that sum.
+        The subarray must contain at least one element.
+
+        Kadane's Algorithm
+
+        Constraints
+- 1 <= nums.length <= 100,000
+- -10,000 <= nums[i] <= 10,000
+- Both positive and negative numbers are allowed.
+- The subarray must be contiguous.
+- Return the maximum sum, not the subarray itself
+
+        - Time complexity: O(n)
+        - Auxiliary space: O(1)
+     */
     public int maxSubArray(int[] nums) {
         int maxSum = nums[0];
         int currentSum = nums[0];

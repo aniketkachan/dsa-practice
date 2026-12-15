@@ -16,6 +16,10 @@ Key invariant: the stack contains exactly the opening brackets that have not yet
 “Invariant” simply means a rule that stays true throughout the algorithm.
 
 Complexity: O(n) time and O(n) worst-case auxiliary space.
+
+Stack pattern — Remember for future interviews
+Whenever a problem involves matching, nesting, reversing, undo operations
+or processing the most recently encountered element first, consider using a Stack.
  */
 public class ValidParentheses {
 

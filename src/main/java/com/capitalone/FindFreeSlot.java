@@ -76,7 +76,7 @@ public class FindFreeSlot {
                 };
             }
 
-            previousEnd = Math.max(previousEnd, end);
+            previousEnd = Math.max(previousEnd, end);   //update previous end.
         }
 
         // Step 4: Check after the last meeting
